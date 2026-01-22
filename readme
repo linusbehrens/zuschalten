@@ -2,3 +2,42 @@ zuschalten
 ==========
 
 A minimal tool for adding text to other text in a system.
+
+Who is who of directories
+-------------------------
+
+- pages: minimal html file
+- statics: minimal non listed html file
+- templates: header and footers
+- files: simply copied
+
+Setup
+-----
+
+1. Change your global settings in main.rs
+
+    sitetitle: String::from("Your name Blog"),
+    language: String::from("de"),
+    author: String::from("your name"),
+    sitegenerator: String::from("zuschalten"),
+    sitemail: String::from("mail@example.com"),
+
+
+2. Make your pages.html with configs
+
+    <!--
+        title:page_one_title
+        description:description_of_page_one
+        created:2026-01-20
+        last_update:2026-01-20
+        author:linusbehrens
+        path:page1.html
+        hidden:false
+    -->
+
+    <h1>page_one</h1>
+
+Run
+---
+
+    $ cargo run
